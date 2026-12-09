@@ -13,4 +13,4 @@ Open `index.html` directly in a browser, or serve this directory with any static
 3. In repository **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
 4. Visit `https://ondiekisteven.github.io` after the Pages deployment completes.
 
-The project cards link directly to their public repositories. Vista uses a screenshot from its documentation; the other project visuals are original CSS illustrations, not screenshots.
+The project cards link directly to their public repositories. Vista uses a screenshot from its documentation, and Pipeline Songbook uses the supplied Google Play artwork (`songbook_image.webp`). AnySD and Live Music Streamer use original CSS illustrations rather than screenshots.

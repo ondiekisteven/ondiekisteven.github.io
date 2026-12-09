@@ -164,22 +164,8 @@ h1 { max-width: 660px; margin-bottom: 20px; font-size: clamp(42px, 3.8vw, 56px);
 .flow-path span { position: absolute; top: 20px; width: 28%; height: 1px; background: var(--accent-deep); opacity: .7; }
 .flow-path span:nth-child(2) { top: 1px; left: 28%; width: 30%; transform: rotate(31deg); transform-origin: left; }
 .flow-path span:nth-child(3) { top: 38px; left: 28%; width: 30%; transform: rotate(-31deg); transform-origin: left; }
-.songbook-visual { background: radial-gradient(ellipse at center, #303627, #1d241e 66%); }
-.songbook-window { width: 76%; max-width: 355px; height: 205px; overflow: hidden; border: 1px solid #424c3f; border-radius: 5px; background: #181e19; box-shadow: 0 16px 42px rgba(0, 0, 0, .3); transform: rotate(1deg); }
-.songbook-topbar { display: flex; height: 24px; align-items: center; gap: 4px; padding: 0 9px; border-bottom: 1px solid #343d34; background: #222a23; }
-.window-dot { width: 4px; height: 4px; border-radius: 50%; background: #63715e; }
-.window-title { margin-left: 9px; color: #879283; font-family: var(--mono); font-size: 6px; letter-spacing: .12em; }
-.songbook-body { display: grid; height: calc(100% - 24px); grid-template-columns: 31px 1fr; }
-.songbook-sidebar { display: flex; flex-direction: column; gap: 13px; align-items: center; padding-top: 16px; border-right: 1px solid #2d372e; }
-.songbook-sidebar span { width: 9px; height: 9px; border: 1px solid #596653; border-radius: 3px; }
-.songbook-sidebar .side-active { border-color: var(--accent); background: var(--accent); }
-.songbook-page { position: relative; display: flex; flex-direction: column; padding: 12px 18px; }
-.sheet-label { color: var(--accent); font-family: var(--mono); font-size: 6px; letter-spacing: .15em; }
-.sheet-title { margin-top: 8px; color: #e4e9dc; font-family: var(--display); font-size: 21px; font-weight: 600; letter-spacing: -.04em; line-height: 1.1; }
-.sheet-rule { width: 34px; height: 1px; margin: 9px 0; background: var(--accent-deep); }
-.sheet-lines { color: #9ca598; font-family: var(--mono); font-size: 7px; line-height: 1.85; }
-.sheet-controls { position: absolute; right: 20px; bottom: 19px; display: flex; gap: 12px; align-items: center; color: #aab4a5; font-size: 8px; }
-.play-button { display: grid; width: 22px; height: 22px; place-items: center; border-radius: 50%; background: var(--accent); color: var(--page); font-size: 8px; }
+.songbook-visual { background: #f5f2fb; }
+.songbook-promo { width: 100%; height: auto; object-fit: contain; }
 .stream-visual { background: radial-gradient(ellipse at 47% 47%, #28382f, #171f1a 72%); }
 .stream-screen { width: 78%; max-width: 360px; padding: 15px; border: 1px solid #3c493f; border-radius: 6px; background: rgba(17, 24, 19, .9); box-shadow: 0 16px 40px rgba(0, 0, 0, .25); }
 .stream-screen-header { display: flex; align-items: center; justify-content: space-between; }
